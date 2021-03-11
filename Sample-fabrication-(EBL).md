@@ -109,3 +109,10 @@ Note: if you have been using a soft mask as a resit, the process is still identi
 Note2: if you have been using Au as mask, use the Au etchant
 
 Note3: if you have been using Al as mask, use the KOH as etchant
+
+![Capture4](https://user-images.githubusercontent.com/77004018/110800831-8559bc80-8274-11eb-8e60-b1731bd2ef52.PNG)
+
+### EBL 2 step Lithography
+
+1. The sample preparation is exactly the same described here above
+2. The EBL process on the first step is the same as well, with the note that you write only half of the structure you are interested in. The Energy used should be 20 kV with 10 um aperture.
