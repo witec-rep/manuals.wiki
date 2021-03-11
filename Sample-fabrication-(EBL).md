@@ -93,3 +93,19 @@ selected and on the gasses available on your RIE
 2. In most cases a Cr mask works just fine
 3. The thickness of the mask depends on the thickness you need to etch, a Cr mask of 30nm
 with a process that uses Cl gasses can withstand for 1 min of etching, on average
+
+![Capture3](https://user-images.githubusercontent.com/77004018/110800606-4461a800-8274-11eb-85b2-abe63f434606.PNG)
+
+## Wet etch
+
+1. This step depends on the material you have used as hard mask
+2. Sink the sample into the etchant to remove the mask, if it was a Cr mask use Cr etchant (1
+min is sufficient to fully remove 30nm of Cr)
+3. Rinse the sample, if you have used Cr, rinse into water for 30 sec and then into new water for 30 additional sec
+4. Dry with nitrogen
+
+Note: if you have been using a soft mask as a resit, the process is still identical, you may need to use acetone or KOH or piranha solution to remove it
+
+Note2: if you have been using Au as mask, use the Au etchant
+
+Note3: if you have been using Al as mask, use the KOH as etchant
