@@ -83,6 +83,10 @@ perform a lift-off afterwards
 
 **Note:** if you were producing a direct structure your process end here, if this was a mask for a dry etching than you have produced your mask
 
+**Note2:** if you are working with tricky structures such as donut-like, the central spot could not be removed during the lift-off due to collapsed PMMA or similar. In these situation there are few things you can try:
+- use a single layer and place an adhision layer before the deposition of your main material
+- either way (2 PMMA layer or 1 PMMA layer) when you put the sample in acetone for the lift off process, you can sonicate it with a low power (30 to 50%) for a short time (5 sec) to 38kHz and 80kHz with this order.
+
 ![Capture2](https://user-images.githubusercontent.com/77004018/110800393-082e4780-8274-11eb-8329-0febf1acb762.PNG)
 
 ## RIE
