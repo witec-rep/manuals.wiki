@@ -1,4 +1,4 @@
-## set-up
+# Set-up
 
 ![setup](https://user-images.githubusercontent.com/77004018/110819660-4df40b80-8286-11eb-8c02-ff06936a0bb9.JPG)
 
