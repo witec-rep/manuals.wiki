@@ -66,10 +66,17 @@ on, on your computer
 6. The folder need to have the setup.sh file with the following content:
 
 `mkdir -p ~/.streamlit/
+
 echo "\
+
 [server]\n\
+
 headless = true\n\
+
 port = $PORT\n\
+
 enableCORS = false\n\
+
 \n\
+
 " > ~/.streamlit/config.toml`
