@@ -32,3 +32,28 @@ Note2: PMMA 475 is more sensitive than 950, this means that during the developin
 will produce and undercut, ideal from the deposition and lift off.
 
 ![Picture1](https://user-images.githubusercontent.com/77004018/110790219-b0d6aa00-8268-11eb-8123-906af8d3f6e2.png)
+
+Note3: If your substrate is already conductive, you can remove step 7, 8, 9 and 10.
+
+## EBL
+
+1. The EBL process is based on you design. If you are performing a 2 step lithography remember
+to put markers and split your design into at least 2 layers.
+2. For High resolution lithography I would suggest 30kV, 10um aperture, 450 uC/cm^2
+3. For standard resolution or 2 step lithography I would suggest 20kV, 10um aperture, 450
+uC/cm^2
+4. For imaging 10kV, 30um aperture
+5. To help you on generating the design you need, you can use the web application https://webpattern-generator.herokuapp.com/ the handbook is save on the nanofab sharepoint
+
+## Developing
+
+1. After the EBL exposition, sink the sample into water for 1min, to remove the e-spacer layer.
+2. Dry the sample with nitrogen
+3. Sink the sample into the developer (MIB/IPA 1:3) for 20 sec
+4. Rinse the sample into IPA for 30 sec
+5. Dry with nitrogen
+6. Plasma ash the sample with 50% power, 20 sec
+
+Note: if the sample doesn’t have a E-spacer layer avoid step 1 and 2
+
+Note2: the developing times are based on the dose I suggested, if you use a different dose duringthe lithography be aware that you may need a different developing time
