@@ -24,3 +24,13 @@ tried as well but without success. In all the sample I have been working on the 
 - The grey line represents the pump laser
 - The red line represents the probe laser
 - The yellow line represents the white lamp for imaging
+
+- HeNe laser is used as probe
+- Any laser with a power above 200uW and the capability of tuning the wavelength and modulating the output with a frequency from 10kHz to 150kHz can work as pump
+- The photodiode is linked to an oscilloscope which perfume the FFT on the fly and the data is then saved on a computer
+- Alternatively the photodiode can be plugged into a lock-in amplifier with the modulation given to the pump as seed
+
+# Experiment
+
+- Turn on the probe and the lamp
+- Switch the ND filters in front of the probe
