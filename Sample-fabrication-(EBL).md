@@ -7,8 +7,8 @@ but any time longer than 30 min will do.
 4. Sonicate the sample for 5 min, 100% power, 80 kHz (in this order)
 5. Rinse the sample with IPA and dry with nitrogen
 6. Plasma ash the sample with 100% power, 5 min
-Note: if your substrate is delicate, or if you already have a material deposited on top of it do not
-use DECON and sonication, sink the sample in acetone for 10 min instead. Then perform 5 and 6.
+
+Note: if your substrate is delicate, or if you already have a material deposited on top of it do not use DECON and sonication, sink the sample in acetone for 10 min instead. Then perform 5 and 6.
 
 ## Spin Coating
 
@@ -17,16 +17,16 @@ plasma ash is required (plasma turn the surface iodophilic improving the flatnes
 2. Place the sample on the spin coater and drop PMMA 475, spin with 3500 rpm, 3500
 acceleration, 1 min
 3. Bake the sample 180 C, 5 min
-4. Remove the sample from the hotplate, lie the sample on a cold surface for 10 sec, then put it
-back into the spin coater
+4. Remove the sample from the hotplate, lie the sample on a cold surface for 10 sec, then put it back into the spin coater
 5. Drop PMMA 950, spin with 3500 rpm, 3500 acceleration, 1 min
 6. Bake the sample 180 C, 5 min
-7. Remove the sample from the hotplate, lie the sample on a cold surface for 10 sec, then put it
-back into the spin coater
+7. Remove the sample from the hotplate, lie the sample on a cold surface for 10 sec, then put it back into the spin coater
 8. Drop E-spacer, spin with 2000 rpm, 2000 acceleration, 1 min
 9. Bake the sample 90 C, 1min
 10. Remove the sample from the hotplate, lie the sample on a cold surface for 10 sec
+
 Note: The 2 PMMA layer are used to improve the lithography quality, if you do not need 2 layer,
 remove step 2, 3, and 4, and use PMMA 950 directly instead.
+
 Note2: PMMA 475 is more sensitive than 950, this means that during the developing process it
 will produce and undercut, ideal from the deposition and lift off.
