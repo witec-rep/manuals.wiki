@@ -128,3 +128,19 @@ kV with 10 um aperture, and the detector has to be the secondary electron detect
 point alignment is mandatory. And an automatic alignment on the markers on the fly is
 mandatory as well. The layer selected now should be only the one with the other half of the
 sample.
+
+![Capture6](https://user-images.githubusercontent.com/77004018/110801527-411aec00-8275-11eb-9610-c92d97159bd9.PNG)
+
+8. Developing, evaporation and lift-off are identical to the first run
+
+# RIE etching
+
+1. The RIE recipe depends on the material you need to remove, on the mask you have and on
+the gasses you can use.
+2. A standard recipe to remove TiN with a Cr mask would use Cl2:BCl2:Ar (84/18/18 sccm)
+
+Note: the numbers used here are referred to the RIE located in the LCN clean room, if you are
+using a different instrument those numbers could work differently for you.
+
+Note2: The recipe used on the LCN is called Yi_TiN, if the recipe on the RIE mentions different
+numbers use the ones present on the RIE, and check on the logbook for the etching rate.
