@@ -72,8 +72,11 @@ Once the ratio is done, you are ready to find the temperature. There are many wa
 
 
 ![a](https://user-images.githubusercontent.com/77004018/110822572-1b97dd80-8289-11eb-95b1-48d40c4d7339.JPG)
+
 ![b](https://user-images.githubusercontent.com/77004018/110822574-1c307400-8289-11eb-86ac-a92448b31909.JPG)
+
 ![c](https://user-images.githubusercontent.com/77004018/110822576-1c307400-8289-11eb-9814-443a0b18b0c1.JPG)
+
 ![d](https://user-images.githubusercontent.com/77004018/110822577-1c307400-8289-11eb-9921-0e2be8134190.JPG)
 
 # Temperature
