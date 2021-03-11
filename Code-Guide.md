@@ -49,3 +49,18 @@ command:
 `Streamlit run Baseline_remover.py`
 - This will open automatically the browser with the application running
 locally
+
+# Update a web-app
+
+If you have made any modification to the code and you want to push the
+update to the server on Heroku here you can find the workflow for it.
+1. You need the Heroku account credential
+2. Install heroku CLI (devcenter.heroku.com/articles/heroku-cli)
+3. You need the github account credential
+4. The github repository needs to be linked to the local code you are working
+on, on your computer
+5. The folder needs to have the Procfile with the following content:
+
+`web: sh setup.sh && streamlit run aj-stream-app.py`
+
+6. The folder need to have the setup.sh file with the following content:
