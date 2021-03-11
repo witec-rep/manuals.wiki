@@ -119,3 +119,12 @@ Note3: if you have been using Al as mask, use the KOH as etchant
 
 ![Capture5](https://user-images.githubusercontent.com/77004018/110801336-0d3fc680-8275-11eb-9077-f0f0c698ebc8.PNG)
 
+3. The developing, evaporation and the lift-off are the same as above
+4. The sample after the first lift-off has half of the structures
+5. The sample is plasma ash for 1 min at 100% of power
+6. The sample is spin coated with the same process used initially
+7. The EBL is now performed finding the markers placed on the first run. The energy used is 20
+kV with 10 um aperture, and the detector has to be the secondary electron detector. A 3
+point alignment is mandatory. And an automatic alignment on the markers on the fly is
+mandatory as well. The layer selected now should be only the one with the other half of the
+sample.
