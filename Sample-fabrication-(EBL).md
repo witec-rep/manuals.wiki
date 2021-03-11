@@ -72,3 +72,5 @@ perform a lift-off afterwards
 Note3: if possible use the central crucible
 
 Note4: if you are producing a RIE hard mask, I suggest Cr, but Au or Al can work as well.
+
+![Capture](https://user-images.githubusercontent.com/77004018/110799899-8fc78680-8273-11eb-9e73-b753532d5f08.PNG)
