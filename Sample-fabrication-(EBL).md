@@ -31,4 +31,4 @@ remove step 2, 3, and 4, and use PMMA 950 directly instead.
 Note2: PMMA 475 is more sensitive than 950, this means that during the developing process it
 will produce and undercut, ideal from the deposition and lift off.
 
-![](![Picture1](https://user-images.githubusercontent.com/77004018/110790219-b0d6aa00-8268-11eb-8123-906af8d3f6e2.png))
+![Picture1](https://user-images.githubusercontent.com/77004018/110790219-b0d6aa00-8268-11eb-8123-906af8d3f6e2.png)
