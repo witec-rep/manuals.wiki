@@ -85,3 +85,11 @@ Note4: if you are producing a RIE hard mask, I suggest Cr, but Au or Al can work
 Note: if you were producing a direct structure your process end here, if this was a mask for a dry etching than you have produced your mask
 
 ![Capture2](https://user-images.githubusercontent.com/77004018/110800393-082e4780-8274-11eb-8329-0febf1acb762.PNG)
+
+## RIE
+
+1. The RIE process and recipe depends on the material you need to etch, on the mask you have
+selected and on the gasses available on your RIE
+2. In most cases a Cr mask works just fine
+3. The thickness of the mask depends on the thickness you need to etch, a Cr mask of 30nm
+with a process that uses Cl gasses can withstand for 1 min of etching, on average
