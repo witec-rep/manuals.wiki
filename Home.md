@@ -7,5 +7,3 @@
 6. photoacustic experiment guide
 7. temperature app guide
 8. pattern generator app guide
-
-`questo e un codice`
