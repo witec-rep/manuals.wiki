@@ -116,3 +116,6 @@ Note3: if you have been using Al as mask, use the KOH as etchant
 
 1. The sample preparation is exactly the same described here above
 2. The EBL process on the first step is the same as well, with the note that you write only half of the structure you are interested in. The Energy used should be 20 kV with 10 um aperture.
+
+![Capture5](https://user-images.githubusercontent.com/77004018/110801336-0d3fc680-8275-11eb-9077-f0f0c698ebc8.PNG)
+
