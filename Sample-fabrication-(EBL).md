@@ -56,4 +56,19 @@ uC/cm^2
 
 Note: if the sample doesn’t have a E-spacer layer avoid step 1 and 2
 
-Note2: the developing times are based on the dose I suggested, if you use a different dose duringthe lithography be aware that you may need a different developing time
+Note2: the developing times are based on the dose I suggested, if you use a different dose during the lithography be aware that you may need a different developing time
+
+## Deposition
+
+1. Load the sample into the evaporator
+2. Deposit the needed material
+3. Unload the sample
+
+Note: if you have used the 2 PMMA layers, there is no need for an adhesion layer
+
+Note2: The deposition must be a thermal evaporation, sputter coating will prevent you to
+perform a lift-off afterwards
+
+Note3: if possible use the central crucible
+
+Note4: if you are producing a RIE hard mask, I suggest Cr, but Au or Al can work as well.
