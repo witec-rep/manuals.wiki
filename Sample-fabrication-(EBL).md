@@ -83,3 +83,5 @@ Note4: if you are producing a RIE hard mask, I suggest Cr, but Au or Al can work
 4. Rinse the sample with IPA and Dry with nitrogen
 
 Note: if you were producing a direct structure your process end here, if this was a mask for a dry etching than you have produced your mask
+
+![Capture2](https://user-images.githubusercontent.com/77004018/110800393-082e4780-8274-11eb-8329-0febf1acb762.PNG)
