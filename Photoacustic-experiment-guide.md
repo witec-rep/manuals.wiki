@@ -102,8 +102,10 @@ then the higher armonics with regular pitch
 
 ![plot](https://user-images.githubusercontent.com/77004018/110820312-e1c5d780-8286-11eb-8482-abe230d1abd3.JPG)
 
-- The goal here if to measure the intensity of the first armonic at different pump wavelength, in order to reconstruct the absorption spectrum
+- If you are using the lockin-amplifier you should read a constant signal out which represent the intensity of the first peak in the time domain. If you
+collect multiple time frame and you stitch them together you can obtain something like the plot here below
 
 ![plot2](https://user-images.githubusercontent.com/77004018/110820313-e1c5d780-8286-11eb-8212-f681dd525c1d.JPG)
 
+- The goal here if to measure the intensity of the first armonic at different pump wavelength, in order to reconstruct the absorption spectrum
 
