@@ -80,3 +80,25 @@ on, on your computer
 `\n\`
 
 `" > ~/.streamlit/config.toml`
+
+7. The folder needs to have the requirement.txt file, if the requirement.txt
+file is not present, it can be generated with the command line (pip freeze >
+requirements.txt). Keep in mind that only the used libraries should be
+present in the requirements.txt file.
+8. After any update to the code you must commit those to the github
+account with the following command lines (be aware of working always on
+the master branch):
+
+`git commit -m "comment"`
+
+`git push`
+
+After the github updates you have to load the code on Heroku with the
+following command lines:
+
+`Heroku login`
+
+`Git push Heroku master`
+
+10. Heroku checks on the code and publish the new version replacing the
+previous one. **You will lose the old version by doing so.**
