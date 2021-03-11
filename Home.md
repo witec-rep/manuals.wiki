@@ -5,5 +5,5 @@
 3. keysight guide
 4. sample preparation guide (EBL)
 5. photoacustic experiment guide
-6. temperature app guide
+6. temperature app workflow
 7. pattern generator app guide
