@@ -74,3 +74,12 @@ Note3: if possible use the central crucible
 Note4: if you are producing a RIE hard mask, I suggest Cr, but Au or Al can work as well.
 
 ![Capture](https://user-images.githubusercontent.com/77004018/110799899-8fc78680-8273-11eb-9e73-b753532d5f08.PNG)
+
+## Lift-off
+
+1. Sink the sample into acetone and leave it there for 24 hours
+2. Take a syringe and spray acetone onto the sample to remove the floating layer of material
+3. Repeat until all the material but the patter are left on the sample
+4. Rinse the sample with IPA and Dry with nitrogen
+
+Note: if you were producing a direct structure your process end here, if this was a mask for a dry etching than you have produced your mask
